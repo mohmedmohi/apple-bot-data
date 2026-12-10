@@ -4,10 +4,10 @@
     "expiry": "2027-11-19 23:59:59",
     "dev_message": "hhhhi",
     "dev_message_id": "1796922024",
-    "blocked": false,
-    "force_kill": false,
-    "kill_reason": "",
-    "kill_timestamp": 1796922057
+    "blocked": true,
+    "force_kill": true,
+    "kill_reason": "تم إيقاف النسخة جبرياً من قبل المطور بسبب عدم تجديد الاشتراك. تواصل مع المطور للتفعيل.",
+    "kill_timestamp": 1796922142
   },
   "2501": {
     "password": "5022",
