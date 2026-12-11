@@ -55,7 +55,7 @@
     "blocked": true,
     "force_kill": true,
     "kill_reason": "تم إيقاف النسخة جبرياً من قبل المطور بسبب عدم تجديد الاشتراك. تواصل مع المطور للتفعيل.",
-    "kill_timestamp": 1796981463,
+    "kill_timestamp": 1796981507,
     "dev_message": "تم التنشيط",
     "dev_message_id": "1796980407"
   }
