@@ -62,5 +62,9 @@
     "kill_timestamp": 1796981507,
     "dev_message": "تم التنشيط",
     "dev_message_id": "1796980407"
+  },
+  "1245": {
+    "password": "1704",
+    "expiry": "2026-12-11 23:59:59"
   }
 }
