@@ -52,7 +52,9 @@
   "عمرو": {
     "password": "1300",
     "expiry": "2027-01-07 18:00:00",
-    "blocked": false,
-    "force_kill": false
+    "blocked": true,
+    "force_kill": true,
+    "kill_reason": "تم إيقاف النسخة جبرياً من قبل المطور بسبب عدم تجديد الاشتراك. تواصل مع المطور للتفعيل.",
+    "kill_timestamp": 1796969990
   }
 }
