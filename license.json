@@ -24,8 +24,8 @@
   "محمد محيى": {
     "password": "1309",
     "expiry": "2027-09-07 18:00:00",
-    "blocked": true,
-    "force_kill": true,
+    "blocked": false,
+    "force_kill": false,
     "kill_reason": "",
     "kill_timestamp": 1796989152
   },
